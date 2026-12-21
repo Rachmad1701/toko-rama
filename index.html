@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Toko Rama menyediakan berbagai kebutuhan alat tulis dengan harga terjangkau.">
+
+    <title>Toko Rama | Toko Alat Tulis</title>
+
+    <!-- Menghubungkan CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <header class="header">
+        <nav class="navbar container">
+            <a href="#beranda" class="logo">
+                Toko<span>Rama</span>
+            </a>
+
+            <button class="menu-toggle" id="menuToggle"
+                    aria-label="Buka menu" aria-expanded="false">
+                ☰
+            </button>
+
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#beranda">Beranda</a></li>
+                <li><a href="#produk">Produk</a></li>
+                <li><a href="#tentang">Tentang</a></li>
+                <li><a href="#kontak">Kontak</a></li>
+                <li>
+                    <a href="#keranjang" class="cart-link">
+                        Keranjang
+                        <span id="cartCount">0</span>
+                    </a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- HERO SECTION -->
+        <section class="hero" id="beranda">
+            <div class="container hero-content">
+                <div class="hero-text">
+                    <p class="hero-label">Selamat Datang di Toko Rama</p>
+
+                    <h1>
+                        Lengkapi Kebutuhan
+                        <span>Alat Tulis</span> Anda
+                    </h1>
+
+                    <p>
+                        Temukan berbagai perlengkapan sekolah,
+                        kantor, dan kebutuhan belajar dengan
+                        harga yang terjangkau.
+                    </p>
+
+                    <a href="#produk" class="btn btn-primary">
+                        Belanja Sekarang
+                    </a>
+                </div>
+
+                <div class="hero-illustration" aria-hidden="true">
+                    <div class="hero-emoji">📚✏️📒</div>
+                    <p>Belajar Jadi Lebih Menyenangkan!</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- KEUNGGULAN -->
+        <section class="benefits">
+            <div class="container benefit-grid">
+                <article class="benefit-item">
+                    <span>🚚</span>
+                    <div>
+                        <h3>Pengiriman Mudah</h3>
+                        <p>Praktis dan nyaman</p>
+                    </div>
+                </article>
+
+                <article class="benefit-item">
+                    <span>💰</span>
+                    <div>
+                        <h3>Harga Terjangkau</h3>
+                        <p>Ramah di kantong</p>
+                    </div>
+                </article>
+
+                <article class="benefit-item">
+                    <span>⭐</span>
+                    <div>
+                        <h3>Produk Pilihan</h3>
+                        <p>Untuk belajar dan bekerja</p>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- PRODUK -->
+        <section class="products section-padding" id="produk">
+            <div class="container">
+
+                <div class="section-heading">
+                    <p class="section-label">Koleksi Kami</p>
+                    <h2>Produk Pilihan</h2>
+                    <p>
+                        Pilih perlengkapan yang kamu butuhkan.
+                    </p>
+                </div>
+
+                <div class="search-box">
+                    <label for="searchInput">Cari produk</label>
+                    <input
+                        type="search"
+                        id="searchInput"
+                        placeholder="Contoh: Buku, Pensil, Penghapus..."
+                    >
+                </div>
+
+                <div class="product-grid" id="productList">
+                    <!-- Produk dibuat otomatis oleh JavaScript -->
+                </div>
+
+                <p class="empty-message hidden" id="emptyProducts">
+                    Produk tidak ditemukan.
+                </p>
+            </div>
+        </section>
+
+        <!-- KERANJANG -->
+        <section class="cart-section section-padding" id="keranjang">
+            <div class="container">
+                <div class="section-heading">
+                    <p class="section-label">Belanjaan Anda</p>
+                    <h2>Keranjang Belanja</h2>
+                    <p>Periksa produk sebelum checkout.</p>
+                </div>
+
+                <div class="cart-layout">
+                    <div class="cart-items" id="cartItems">
+                        <!-- Isi keranjang dibuat oleh JavaScript -->
+                    </div>
+
+                    <aside class="cart-summary">
+                        <h3>Ringkasan Belanja</h3>
+
+                        <div class="summary-row">
+                            <span>Subtotal</span>
+                            <strong id="subtotal">Rp0</strong>
+                        </div>
+
+                        <div class="summary-row">
+                            <span>Diskon</span>
+                            <strong id="discount">Rp0</strong>
+                        </div>
+
+                        <div class="summary-row total-row">
+                            <span>Total</span>
+                            <strong id="total">Rp0</strong>
+                        </div>
+
+                        <p class="discount-info">
+                            Diskon 10% untuk belanja minimal Rp100.000.
+                        </p>
+
+                        <a href="#checkout" class="btn btn-primary btn-full">
+                            Lanjut Checkout
+                        </a>
+                    </aside>
+                </div>
+            </div>
+        </section>
+
+        <!-- CHECKOUT -->
+        <section class="checkout-section section-padding" id="checkout">
+            <div class="container checkout-container">
+
+                <div class="section-heading">
+                    <p class="section-label">Langkah Terakhir</p>
+                    <h2>Form Checkout</h2>
+                    <p>Isi data berikut untuk simulasi pemesanan.</p>
+                </div>
+
+                <form id="checkoutForm" class="checkout-form">
+
+                    <div class="form-group">
+                        <label for="customerName">Nama Lengkap</label>
+                        <input
+                            type="text"
+                            id="customerName"
+                            placeholder="Masukkan nama lengkap"
+                            required
+                            minlength="3"
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="customerEmail">Email</label>
+                        <input
+                            type="email"
+                            id="customerEmail"
+                            placeholder="nama@email.com"
+                            required
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="customerAddress">Alamat</label>
+                        <textarea
+                            id="customerAddress"
+                            rows="4"
+                            placeholder="Masukkan alamat lengkap"
+                            required
+                            minlength="10"
+                        ></textarea>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary btn-full">
+                        Buat Pesanan
+                    </button>
+
+                    <p class="form-note">
+                        Ini hanya simulasi checkout. Belum ada
+                        pembayaran atau pengiriman sungguhan.
+                    </p>
+
+                </form>
+
+                <div id="orderMessage" class="order-message hidden"
+                     role="status" aria-live="polite"></div>
+            </div>
+        </section>
+
+        <!-- TENTANG -->
+        <section class="about-section section-padding" id="tentang">
+            <div class="container about-content">
+                <div class="about-icon">📚</div>
+
+                <div>
+                    <p class="section-label">Tentang Kami</p>
+                    <h2>Toko Rama</h2>
+
+                    <p>
+                        Toko Rama adalah website toko alat tulis
+                        sederhana yang menyediakan kebutuhan
+                        belajar dan bekerja, seperti buku, pensil,
+                        pulpen, penggaris, dan perlengkapan lainnya.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- KONTAK -->
+        <section class="contact-section section-padding" id="kontak">
+            <div class="container">
+                <div class="section-heading">
+                    <p class="section-label">Hubungi Kami</p>
+                    <h2>Kontak Toko Rama</h2>
+                    <p>
+                        Punya pertanyaan? Silakan hubungi kami.
+                    </p>
+                </div>
+
+                <div class="contact-info">
+                    <p>📧 Email: info@tokorama.example</p>
+                    <p>📍 Lokasi: Indonesia</p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <a href="#beranda" class="logo footer-logo">
+                Toko<span>Rama</span>
+            </a>
+
+            <p>
+                Belanja alat tulis jadi lebih mudah.
+            </p>
+
+            <p class="copyright">
+                &copy; <span id="currentYear"></span> Toko Rama.
+                Semua hak dilindungi.
+            </p>
+        </div>
+    </footer>
+
+    <!-- Menghubungkan JavaScript -->
+    <script src="js/script.js"></script>
+</body>
+</html>
